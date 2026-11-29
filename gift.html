@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Give TidyAway this holiday</title>
-<meta name="description" content="Send someone you love a month of TidyAway Pro, free. Code HOLIDAYS2026, redeem by Dec 31, 2026.">
+<title>Give TidyAway Pro for life</title>
+<meta name="description" content="Give TidyAway Pro for life with an Apple Gift Card ($39.99 once). Or try Pro free for a month with code HOLIDAYS2026.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFF7EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14161F" media="(prefers-color-scheme: dark)">
 <meta name="referrer" content="no-referrer">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tidyaway.app/gift">
-<meta property="og:title" content="A gift of space: 1 month of TidyAway Pro, free">
-<meta property="og:description" content="Code HOLIDAYS2026. Redeem by Dec 31, 2026.">
+<meta property="og:title" content="A gift of space: TidyAway Pro for life">
+<meta property="og:description" content="$39.99 once, with an Apple Gift Card. Or try Pro free for a month: HOLIDAYS2026.">
 <meta property="og:image" content="https://tidyaway.app/assets/gift-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -51,24 +51,28 @@
 </header>
 <main class="doc gift" id="main">
 <h1>A gift of space</h1>
-<p>Send someone you love a month of TidyAway Pro, free. It's a kind gift for anyone whose iPhone keeps saying it's full.</p>
-<img class="gift__card" src="assets/gift-card.webp" width="1000" height="930" alt="TidyAway gift card: 1 month of Pro, free. Use code HOLIDAYS2026. Redeem by Dec 31.">
+<p>Give TidyAway Pro for life to someone whose iPhone keeps saying it's full. Pay once, they keep Pro.</p>
+<img class="gift__card" src="assets/gift-card.webp" width="1000" height="930" alt="TidyAway gift card: Pro for life, $39.99 once. A gift with an Apple Gift Card.">
 
+<h2>How to give it</h2>
+<ol>
+  <li><b>Send them an Apple Gift Card.</b> $45 covers Lifetime Pro ($39.99) plus sales tax anywhere in the US.</li>
+  <li><b>Tell them it's for TidyAway.</b> Tap "Send the gift" below for a ready-made message with the App Store link.</li>
+  <li><b>They add the gift card to their Apple Account,</b> get TidyAway free, then go to More &rsaquo; TidyAway Pro and choose <b>$39.99 once</b>.</li>
+</ol>
 <div class="gift__btns">
-  <button class="btn btn--ink" type="button" id="share">Send this gift</button>
-  <a class="btn btn--ghost" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6836546403&amp;code=HOLIDAYS2026" rel="noopener">Redeem it yourself</a>
+  <a class="btn btn--ink" href="https://www.apple.com/shop/gift-cards" rel="noopener">Send an Apple Gift Card</a>
+  <button class="btn btn--ghost" type="button" id="share">Send the gift</button>
 </div>
 <p class="gift__note" id="note" role="status" aria-live="polite"></p>
-<p>Or share the code: <span class="gift__code">HOLIDAYS2026</span></p>
 
-<h2>How it works</h2>
-<ol>
-  <li>Send the gift by Messages, email or anywhere else.</li>
-  <li>They open the link on their iPhone or iPad. The App Store opens with the code already filled in.</li>
-  <li>They get TidyAway, free, and their first month of Pro is free.</li>
-</ol>
+<h2>Trying TidyAway yourself?</h2>
+<p>TidyAway is free. This December, code <span class="gift__code">HOLIDAYS2026</span> adds a free month of Pro. After that it's $4.99 a month, or pay once for Lifetime Pro at $39.99.</p>
+<div class="gift__btns">
+  <a class="btn btn--ink" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6836546403&amp;code=HOLIDAYS2026" rel="noopener">Get a free month of Pro</a>
+</div>
 
-<p class="gift__fine">Code HOLIDAYS2026, redeem by Dec 31, 2026. For new or returning TidyAway Pro subscribers. 1 month free, then $4.99/month; auto-renews until cancelled. You can cancel any time in Settings &rsaquo; Apple Account &rsaquo; Subscriptions.</p>
+<p class="gift__fine">Code HOLIDAYS2026, redeem by Dec 31, 2026. For new or returning TidyAway Pro subscribers. Pro Monthly, 1 month free, then $4.99/month; auto-renews until cancelled. You can cancel any time in Settings &rsaquo; Apple Account &rsaquo; Subscriptions. Lifetime Pro is a one-time in-app purchase of $39.99 (US price; tax may apply). Apple Gift Cards are sold by Apple and can pay for App Store purchases, including in-app purchases. Apple and Apple Gift Card are trademarks of Apple Inc.</p>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -89,13 +93,13 @@
 </footer>
 <script>
 (function () {
-  var url = 'https://tidyaway.app/gift';
-  var text = 'A little gift for you: a month of TidyAway Pro, free. It copies your photos off your iPhone, checks every copy, and frees up space. Use code HOLIDAYS2026 by Dec 31.';
+  var url = 'https://apps.apple.com/app/id6836546403';
+  var text = 'A little gift for you: TidyAway Pro for life. I sent you an Apple Gift Card for it. Add the card to your Apple Account, get TidyAway (free) from the App Store, then in the app go to More > TidyAway Pro and choose $39.99 once. It copies your photos off your iPhone, checks every copy, and frees up space.';
   var btn = document.getElementById('share'), note = document.getElementById('note');
   function say(t) { note.textContent = t; }
   btn.addEventListener('click', function () {
     if (navigator.share) {
-      navigator.share({ title: 'A gift of space', text: text, url: url }).catch(function () {});
+      navigator.share({ title: 'TidyAway Pro for life', text: text, url: url }).catch(function () {});
       return;
     }
     var full = text + ' ' + url;
