@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Give TidyAway this holiday</title>
+<meta name="description" content="Send someone you love a month of TidyAway Pro, free. Code HOLIDAYS2026, redeem by Dec 31, 2026.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFF7EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161F" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tidyaway.app/gift">
+<meta property="og:title" content="A gift of space: 1 month of TidyAway Pro, free">
+<meta property="og:description" content="Code HOLIDAYS2026. Redeem by Dec 31, 2026.">
+<meta property="og:image" content="https://tidyaway.app/assets/gift-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/app-icon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  .gift { text-align: center; }
+  .gift__card { display: block; width: min(100%, 460px); height: auto; margin: 8px auto 28px; border-radius: 28px; box-shadow: var(--shadow-lg); }
+  .gift__btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 8px 0 10px; }
+  .gift__code { font-family: var(--mono); font-weight: 700; letter-spacing: .08em; }
+  .gift__note { min-height: 1.5em; color: var(--accent-text); font-weight: 600; }
+  .gift__fine { font-size: .92rem; opacity: .85; }
+  .gift ol { text-align: left; list-style: decimal; padding-left: 1.4em; margin: 0 auto 18px; max-width: 34em; }
+  .gift ol li { margin: 6px 0; }
+  .gift__fine { max-width: 34em; margin: 18px auto 0; }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav nav--doc">
+  <div class="wrap nav__row">
+    <a class="brand" href="index.html" aria-label="TidyAway, home">
+      <img src="assets/app-icon-64.png" width="30" height="30" alt="">
+      <span class="brand__word">Tidy<span>Away</span></span>
+    </a>
+    <nav class="nav__links nav__links--doc" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <a class="btn btn--ink btn--sm" href="https://apps.apple.com/app/id6836546403" rel="noopener">Get the app</a>
+  </div>
+  <div class="meter" aria-hidden="true"></div>
+</header>
+<main class="doc gift" id="main">
+<h1>A gift of space</h1>
+<p>Send someone you love a month of TidyAway Pro, free. It's a kind gift for anyone whose iPhone keeps saying it's full.</p>
+<img class="gift__card" src="assets/gift-card.webp" width="1000" height="930" alt="TidyAway gift card: 1 month of Pro, free. Use code HOLIDAYS2026. Redeem by Dec 31.">
+
+<div class="gift__btns">
+  <button class="btn btn--ink" type="button" id="share">Send this gift</button>
+  <a class="btn btn--ghost" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6836546403&amp;code=HOLIDAYS2026" rel="noopener">Redeem it yourself</a>
+</div>
+<p class="gift__note" id="note" role="status" aria-live="polite"></p>
+<p>Or share the code: <span class="gift__code">HOLIDAYS2026</span></p>
+
+<h2>How it works</h2>
+<ol>
+  <li>Send the gift by Messages, email or anywhere else.</li>
+  <li>They open the link on their iPhone or iPad. The App Store opens with the code already filled in.</li>
+  <li>They get TidyAway, free, and their first month of Pro is free.</li>
+</ol>
+
+<p class="gift__fine">Code HOLIDAYS2026, redeem by Dec 31, 2026. For new or returning TidyAway Pro subscribers. 1 month free, then $4.99/month; auto-renews until cancelled. You can cancel any time in Settings &rsaquo; Apple Account &rsaquo; Subscriptions.</p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="brand" href="index.html" aria-label="TidyAway, home">
+        <img src="assets/app-icon-64.png" width="24" height="24" alt="">
+        <span class="brand__word">Tidy<span>Away</span></span>
+      </a>
+      <nav class="foot__links" aria-label="Footer">
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="https://apps.apple.com/app/id6836546403" rel="noopener">App Store</a>
+      </nav>
+      <p class="foot__copy">&copy; 2026 TidyAway</p>
+    </div>
+    <p class="foot__legal">Apple, iPhone, iPad and App Store are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var url = 'https://tidyaway.app/gift';
+  var text = 'A little gift for you: a month of TidyAway Pro, free. It copies your photos off your iPhone, checks every copy, and frees up space. Use code HOLIDAYS2026 by Dec 31.';
+  var btn = document.getElementById('share'), note = document.getElementById('note');
+  function say(t) { note.textContent = t; }
+  btn.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: 'A gift of space', text: text, url: url }).catch(function () {});
+      return;
+    }
+    var full = text + ' ' + url;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(full).then(function () { say('Copied. Paste it into a message to send your gift.'); }, function () { say('Copy this: ' + full); });
+    } else {
+      say('Copy this: ' + full);
+    }
+  });
+})();
+</script>
+</body>
+</html>
