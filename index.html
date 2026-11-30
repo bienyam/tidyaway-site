@@ -508,7 +508,9 @@
 <p>TidyAway deletes nothing on its own. When you select items, sign off, and approve, the app asks Apple Photos to delete exactly those items, and Apple shows its own confirmation. Apple normally keeps deleted items in Recently Deleted for up to 30 days. If iCloud Photos is on, the deletion also applies to iCloud Photos and your other devices. Favorites are never deleted, and one copy of every duplicate is always kept. The approval, item count, and outcome are recorded in the local activity log, without file names.</p>
 <p>If you approve removing a downloaded iCloud Drive file, the app asks iCloud Drive to remove the downloaded copy from your iPhone. The file stays in iCloud Drive.</p>
 <h2>Archiving</h2>
-<p>When you approve an archive, the app copies the items you selected to the place you chose: a drive plugged into your iPhone, a folder in Files (such as iCloud Drive or a file server), or a connected Google Drive, OneDrive, or Dropbox account. If an original is stored only in iCloud Photos, the app downloads it from Apple first. Each copy is checked against its original. The app only adds copies there; it never changes or deletes anything in your archive.</p>
+<p>When you approve an archive, the app copies the items you selected to the place you chose: a drive plugged into your iPhone, a folder in Files (such as iCloud Drive or a file server), or a connected Google Drive, OneDrive, or Dropbox account. If an original is stored only in iCloud Photos, the app downloads it from Apple first. Each copy is checked against its original. The app only adds copies there and never changes them. It deletes a copy there only when you select extra copies of the same item in Get back › Duplicate copies and approve; one copy of each item always stays. Extra copies deleted from Google Drive, OneDrive or Dropbox go to that service's bin.</p>
+<p>Make smaller saves a smaller copy of an archived video to Apple Photos on your iPhone. The original is deleted only when you approve, the same way as any other deletion, and its full-size copy stays in your archive.</p>
+<p>Large files in Files reads the names and sizes of the files in a folder you choose, never their contents, to list the biggest. It removes a download or moves a file to Recently Deleted in Files only for the files you select and approve.</p>
 <p>If you connect Google Drive, OneDrive, or Dropbox, that service signs you in on its own page and gives TidyAway access only to the files it creates (Google Drive) or to its own app folder (Dropbox), where TidyAway can't see your other files. OneDrive grants access to your files so that copies can be saved in a normal, visible folder; TidyAway only adds copies to a TidyAway folder in My files and never opens, changes or deletes anything else. To show which account is connected, the app keeps the account's email address or name on your iPhone; it isn't sent anywhere else. Copies go straight to that service; occasionally an item is briefly prepared in temporary storage on your iPhone and removed after upload. The sign-in is kept in your iPhone's Keychain. Disconnecting removes it from your iPhone; your archived copies stay with the service. That service's own privacy policy covers what it stores.</p>
 <p>After a verified copy, the app keeps a local list of each copy's file name, location, size, fingerprint, and date, and the identifier of the photo it came from, so you can find a copy and put it back. Deleting originals after archiving is offered only when the app can confirm the copy is safe at its destination. The list stays on your iPhone and is removed when you delete the app.</p>
 <h2>Check-ins and reminders</h2>
@@ -520,7 +522,7 @@
 <p>TidyAway Pro is sold through Apple. Apple handles payment; the app only learns whether Pro is active.</p>
 <h2>Questions</h2>
 <p>For privacy questions, email <a href="mailto:hello@tidyaway.app">hello@tidyaway.app</a> or use the <a href="support.html">TidyAway support page</a>. If you report a problem on the public issue list linked from that page, leave out personal photos and library information.</p>
-<p>Last updated: November 27, 2026.</p>
+<p>Last updated: November 30, 2026.</p>
 </template>
 <template id="tpl-support">
 <h1>Support</h1>
@@ -533,7 +535,7 @@
 <dt>How does Free up work?</dt>
 <dd>Free up finds the biggest things on your iPhone or iPad. You pick what goes, sign off, and Apple asks you to confirm. Deleted items wait in Recently Deleted for 30 days; empty it in Photos to get the space back.</dd>
 <dt>How does Archive work?</dt>
-<dd>Archive copies photos and files from your iPhone or iPad and iCloud to a place you choose and checks every copy. It only adds copies there; it never deletes or changes anything in your archive.</dd>
+<dd>Archive copies photos and files from your iPhone or iPad and iCloud to a place you choose and checks every copy. It only adds copies there and never changes them; it deletes only extra copies of the same item that you select, always keeping one.</dd>
 <dt>What is the Storage Score?</dt>
 <dd>One number from free space alone: free space &divide; total space &times; 4, capped at 100. It is not a measure of speed, battery or the health of your device.</dd>
 <dt>Can TidyAway clear apps or System Data?</dt>
