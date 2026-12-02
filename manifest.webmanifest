@@ -1,7 +1,7 @@
 {
   "name": "TidyAway",
   "short_name": "TidyAway",
-  "description": "Move it. Prove it. Free space.",
+  "description": "Sift it. Stash it. Fetch it.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
