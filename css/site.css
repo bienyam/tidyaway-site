@@ -900,3 +900,17 @@ html.sheet-open { overflow: hidden; }
   .poster .display--final { text-shadow: 0 1px 18px rgba(22, 11, 5, .45); }
   .poster .fine, .poster .for { text-shadow: 0 1px 10px rgba(22, 11, 5, .6); }
 }
+
+/* ---------- help articles (help/*.html only; scoped to .doc--article, no effect on other pages) ---------- */
+.doc--article .crumbs { font-size: 15px; margin-bottom: 10px; }
+.doc--article .crumbs a { font-weight: 600; }
+.doc--article ol, .doc--article ul { margin: 0 0 18px; padding-left: 1.4em; color: var(--ink-2); }
+.doc--article ol { list-style: decimal; }
+.doc--article ul { list-style: disc; }
+.doc--article li { margin-bottom: 8px; padding-left: 4px; }
+.doc--article li b { color: var(--ink); }
+.doc--article ul.hub, .doc--article ul.related { list-style: none; padding-left: 0; }
+.doc--article ul.hub li { padding: 18px 0; margin: 0; border-top: 1px solid var(--line); }
+.doc--article ul.hub li b { font-size: 18px; letter-spacing: -.012em; }
+.doc--article ul.related li { padding-left: 0; }
+.doc--article .updated { font-size: 14px; margin-top: 36px; }
