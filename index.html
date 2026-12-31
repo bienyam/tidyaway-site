@@ -287,7 +287,7 @@
     <div class="sec__head">
       <p class="kicker"><span>03</span>The proof</p>
       <h2 class="h2" id="h-proof">Every copy is checked.</h2>
-      <p class="lead lead--sm">TidyAway does not take the copy on trust. Each copy must match its original's size, and on Google Drive, OneDrive and Dropbox the service's own checksum too. Before an original can be removed, one copy is brought back and checked byte for byte. Run one and watch.</p>
+      <p class="lead lead--sm">TidyAway does not take the copy on trust. Each copy must match its original's size, and on Google Drive, OneDrive and Dropbox the service's own checksum too. Before an original can be removed, one copy is brought back and checked against the original. Run one and watch.</p>
     </div>
 
     <div class="card proof" id="proofDemo" data-state="idle">
@@ -320,7 +320,7 @@
         <ol class="checks" id="checks">
           <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><em>1</em></span><div><b>Copied and checked</b><span>Each copy matches its original's size and OneDrive's own checksum.</span></div></li>
           <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><em>2</em></span><div><b>Where they are</b><span>You are shown where the copies have been saved.</span></div></li>
-          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><em>3</em></span><div><b>One brought back and checked</b><span>A copy is fetched back and compared with the original, byte for byte.</span></div></li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><em>3</em></span><div><b>One brought back and checked</b><span>A copy is fetched back and checked against the original.</span></div></li>
           <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><em>4</em></span><div><b>Your OK</b><span>You say yes. Then Apple asks you too.</span>
             <button class="btn btn--soft btn--sm" type="button" id="proofOk" disabled>Give your OK</button></div></li>
         </ol>
@@ -570,7 +570,7 @@
 <dt>What about duplicates?</dt>
 <dd>One copy of every duplicate is always kept.</dd>
 <dt>How is a copy checked?</dt>
-<dd>Each copy is checked against its original: the size must match, and on Google Drive, OneDrive and Dropbox the service's own checksum must match too. Before TidyAway offers to remove an original, one copy is brought back and checked byte for byte.</dd>
+<dd>Each copy is checked against its original: the size must match, and on Google Drive, OneDrive and Dropbox the service's own checksum must match too. Before TidyAway offers to remove an original, one copy is brought back and checked against the original.</dd>
 <dt>What gets deleted?</dt>
 <dd>TidyAway deletes only what you approve, and then Apple asks you to confirm too. Before it offers to remove an original after archiving, it checks the copy first.</dd>
 <dt>Can I get a copy back?</dt>

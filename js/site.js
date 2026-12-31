@@ -424,7 +424,7 @@
       [/smart pro|best shot|screenshot/i, 'Smart Pro is part of TidyAway Pro: the best shot with the reason it was chosen, and screenshots read on the device.'],
       [/\bipad\b/i, 'Yes, TidyAway runs on iPhone and iPad.'],
       [/price|cost|is it free|for free|free to|\bpay|\bpro\b|subscription|purchase|how much/i, 'TidyAway is free to download. TidyAway Pro is an in-app purchase. The App Store shows the current prices.'],
-      [/\bsha(-?256)?\b|hash|fingerprint|verif|\bbyte|prove|proof|how.*(check|know)|checked/i, 'Each copy is checked against its original: the size must match, and on Google Drive, OneDrive and Dropbox the service\'s own checksum must match too. Before TidyAway offers to remove an original, one copy is brought back and checked byte for byte.'],
+      [/\bsha(-?256)?\b|hash|fingerprint|verif|\bbyte|prove|proof|how.*(check|know)|checked/i, 'Each copy is checked against its original: the size must match, and on Google Drive, OneDrive and Dropbox the service\'s own checksum must match too. Before TidyAway offers to remove an original, one copy is brought back and checked against the original.'],
       [/bring.*back|get.*back|restore|undo|recover/i, 'Anything TidyAway copied can be brought back.'],
       [/privacy|private|track|analytics|\bads?\b|account|sign.?up|log.?in|see my|your server|developer|upload to you/i, 'No account, no ads and no analytics. Your photos never go to the developer, and scanning happens on the device.'],
       [/where|google|onedrive|dropbox|icloud drive|\bcloud\b|\bdrive\b|usb|ssd|\bfiles\b|server|\bnas\b|destination/i, 'You choose where copies go: a drive plugged into your iPhone or iPad, a folder in Files (iCloud Drive or a home server), Google Drive, OneDrive or Dropbox.'],
