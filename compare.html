@@ -66,21 +66,31 @@ body{padding-bottom:0!important}
 .xn.keep span{border:3px solid var(--safe)}
 .act{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:24px}
 .act p{color:var(--ink-2);font-size:15px;max-width:44em}
-/* matrix */
-.mx{width:100%;border-collapse:collapse;margin-top:34px}
-.mx th,.mx td{text-align:left;padding:17px 16px;border-top:1px solid var(--line);vertical-align:top}
-.mx thead th{border:0;font-size:18px;padding-bottom:14px}
-.mx tbody th{font-weight:650;width:32%;padding-left:0}
-.mx td{width:34%;color:var(--ink-2)}
-.mx td b{color:var(--ink);font-weight:600}
-.mx .t{background:var(--tint)}
-.mx thead .t{border-radius:20px 20px 0 0;color:var(--accent-text)}
-.mx tbody tr:last-child .t{border-radius:0 0 20px 20px}
-.m{display:inline-block;width:17px;height:17px;border-radius:50%;border:2px solid var(--ink-2);margin-right:10px;vertical-align:-3px}
-.m.y{background:var(--safe);border-color:var(--safe)}
-.m.h{background:linear-gradient(90deg,var(--caution) 50%,transparent 50%);border-color:var(--caution)}
-.key{display:flex;gap:24px;flex-wrap:wrap;margin-top:18px;font-size:14px;color:var(--ink-2)}
-.key .m{margin-right:7px}
+/* feature table */
+.score{display:grid;gap:14px;margin-top:34px}
+.score>div{display:grid;grid-template-columns:130px 1fr 52px;gap:16px;align-items:center}
+.score strong{font-size:30px;letter-spacing:-.03em;text-align:right}
+.sb-r{display:flex;gap:4px;height:26px}.sb-r i{border-radius:8px}
+.sb-r .y{background:var(--safe)}.sb-r .h{background:var(--caution)}.sb-r .n{background:var(--line)}
+.ft{width:100%;border-collapse:separate;border-spacing:0;margin-top:44px;table-layout:fixed}
+.ft th,.ft td{padding:13px 14px;border-top:1px solid var(--line);text-align:center;vertical-align:middle}
+.ft th{text-align:left;font-weight:550;padding-left:0}
+.ft thead th{position:sticky;top:64px;z-index:5;background:var(--bg);border:0;font-size:18px;font-weight:700;width:25%;text-align:center;padding-block:16px}
+.ft thead th:first-child{width:50%;text-align:left}.ft thead th:nth-child(2){padding-left:14px}
+.ft .t{background:var(--tint)}
+.ft thead .t{background:var(--surface);color:var(--accent-text);border-radius:18px 18px 0 0}
+.ft tbody:last-child tr:last-child .t{border-radius:0 0 18px 18px}
+.ft .gr th{font-size:22px;font-weight:700;letter-spacing:-.02em;padding-top:36px;color:var(--accent-text)}
+.ft .gr th,.ft .gr td{border-top:0}
+.ft small{display:block;font-size:13.5px;line-height:1.3;color:var(--ink-2);margin-top:4px}
+.k{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;vertical-align:middle}
+.k svg{width:17px;height:17px;fill:none;stroke:var(--bg);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.k.y{background:var(--safe)}
+.k.h{border:2px solid var(--caution);background:linear-gradient(90deg,var(--caution) 50%,transparent 50%)}
+.k.n::before{content:"";width:16px;height:3px;border-radius:3px;background:var(--ink-2);opacity:.55}
+.key{display:flex;gap:22px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:var(--ink-2)}
+.key .k{margin-right:8px}
+.x-tint{background:var(--tint)}
 /* bento */
 .bn{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:36px}
 .bx{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:24px;display:flex;flex-direction:column}
@@ -103,15 +113,6 @@ body{padding-bottom:0!important}
 .lv img{width:92px;height:122px;object-fit:cover;border-radius:12px;position:absolute;inset:0;box-shadow:0 0 0 3px var(--surface)}
 .lv div:first-child img:nth-child(1){transform:translate(-20px,-10px);opacity:.4}.lv div:first-child img:nth-child(2){transform:translate(-10px,-5px);opacity:.7}
 .gz svg{width:100%;max-width:220px}
-/* full list */
-.x-all{--g:rgba(255,247,238,.05);background:linear-gradient(var(--g) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,var(--g) 1px,transparent 1px) 0 0/44px 44px,#14172C;color:#FFF7EE}
-.x-all .lead{color:#C3C5D3}
-.al{columns:3;column-gap:20px;margin-top:36px}
-.ag{break-inside:avoid;background:#1D2140;border:1px solid rgba(255,247,238,.16);border-radius:24px;padding:24px;margin-bottom:20px}
-.ag h3{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:21px;letter-spacing:-.02em;color:#FF8A5C;margin-bottom:8px}
-.ag h3 span{font-size:14px;color:#3DDC97;border:1.5px solid #3DDC97;border-radius:99px;padding:3px 11px;letter-spacing:0}
-.ag li{padding:12px 0;border-top:1px solid rgba(255,247,238,.13);color:#C3C5D3;font-size:15.5px}
-.ag li b{display:block;color:#FFF7EE;font-weight:650;font-size:16.5px}
 /* chooser */
 .ch{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}
 .ch div{border-radius:28px;padding:clamp(24px,3vw,38px);border:1px solid var(--line)}
@@ -120,10 +121,9 @@ body{padding-bottom:0!important}
 .ch li{padding:12px 0;border-top:1px solid var(--line)}.ch ul{margin-top:18px}
 .x-end{background:#14172C;color:#FFF7EE;text-align:center;padding:clamp(60px,8vw,108px) 20px}
 .x-end .btn{margin-top:28px;background:#FF8A5C;color:#1F1108}
-@media(max-width:1000px){.al{columns:2}}@media(max-width:680px){.al{columns:1}}
 @media(max-width:900px){.flow{grid-template-columns:1fr;justify-items:center}.ph{width:230px}.lane{height:150px;width:100%;margin:8px 0}.lane .wd{display:none}.dst{width:100%;max-width:340px}.xd,.ch{grid-template-columns:1fr}.xp>p{min-height:0}.bx,.bx.w{grid-column:1/-1}}
 @media(min-width:901px){.lane .nr{display:none}}
-@media(max-width:640px){.mx,.mx tbody,.mx tr,.mx td,.mx tbody th{display:block;width:auto}.mx thead{display:none}.mx tr{border-top:1px solid var(--line);padding:18px 0}.mx th,.mx td{border:0;padding:4px 0}.mx tbody th{font-size:18px;padding-bottom:8px}.mx td::before{content:attr(data-n);display:block;font-size:13px;font-weight:650;color:var(--ink-2)}.mx .t{border-radius:14px!important;padding:12px 14px;margin-top:8px}.mx .t::before{color:var(--accent-text)}.stp{flex-wrap:wrap;gap:8px;justify-content:center}.stp i{display:none}}
+@media(max-width:640px){.score>div{grid-template-columns:1fr auto;gap:6px 12px}.score .sb-r{grid-row:2;grid-column:1/-1}.ft th,.ft td{padding:12px 6px}.ft th{padding-left:0;font-size:16px;line-height:1.3}.ft thead th{font-size:14.5px;width:27%}.ft thead th:first-child{width:50%}.ft thead th:nth-child(2){padding-left:6px}.ft thead th:last-child{width:23%}.ft small{font-size:12.5px}.stp{flex-wrap:wrap;gap:8px;justify-content:center}.stp i{display:none}}
 @media(prefers-reduced-motion:reduce){.ph__g i,.bar i,.lane>svg path{animation:none}.bar i{transform:scaleX(.38)}.ph__g i:not(.stay){opacity:.1}}
 </style>
 </head>
@@ -146,6 +146,73 @@ body{padding-bottom:0!important}
  <ul class="dst"><li>Google Drive<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 7.3 14 15 4.5"/></svg></li><li>OneDrive<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 7.3 14 15 4.5"/></svg></li><li>Dropbox<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 7.3 14 15 4.5"/></svg></li></ul>
 </div></div></section>
 
+<section class="x-sec" id="all"><div class="wrap">
+<h2 class="h2">35 things TidyAway does. Apple Photos does 4.</h2>
+<p class="lead">It does part of 10 more. The other 21? Not that we know of.</p>
+<div class="score"><div><b>TidyAway</b><div class="sb-r "><i class="y" style="flex:35"></i></div><strong>35</strong></div><div><b>Apple Photos</b><div class="sb-r "><i class="y" style="flex:4"></i><i class="h" style="flex:10"></i><i class="n" style="flex:21"></i></div><strong>4</strong></div></div>
+<table class="ft"><thead><tr><th scope="col">Feature</th><th scope="col">Apple Photos</th><th scope="col" class="t">TidyAway</th></tr></thead>
+<tbody><tr class="gr"><th scope="rowgroup" colspan="2">Archive</th><td class="t"></td></tr>
+<tr><th scope="row">Archive to Google Drive, OneDrive or Dropbox</th><td><i class="k h"></i><span class="sr">Partly. </span><small>By hand</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Check every copy before anything is cleared</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Move whole years and trips out in one go</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Copy big batches to your storage overnight</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Spot what's already archived but still on the phone</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Get archived photos back, full size</th><td><i class="k h"></i><span class="sr">Partly. </span><small>From iCloud</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+</tbody>
+<tbody><tr class="gr"><th scope="rowgroup" colspan="2">Video size compression</th><td class="t"></td></tr>
+<tr><th scope="row">Compress a video: Low, Medium or High</th><td><i class="k h"></i><span class="sr">Partly. </span><small>In iMovie</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Compress a whole batch</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">See the size before and after</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Small copy here, original stored elsewhere</th><td><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span><small>In iCloud</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span><small>Big videos</small></td></tr>
+</tbody>
+<tbody><tr class="gr"><th scope="rowgroup" colspan="2">Memories</th><td class="t"></td></tr>
+<tr><th scope="row">A page for each child, with their age</th><td><i class="k h"></i><span class="sr">Partly. </span><small>People, no ages</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Milestones suggested, like first steps</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Best of every year, yours to swap</th><td><i class="k h"></i><span class="sr">Partly. </span><small>Memory movies</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Saved to your storage by child, year and event</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+</tbody>
+<tbody><tr class="gr"><th scope="rowgroup" colspan="2">Smart groups</th><td class="t"></td></tr>
+<tr><th scope="row">Look-alike shots, best one kept</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Selfie takes, best one kept</th><td><i class="k h"></i><span class="sr">Partly. </span><small>Selfies album</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Blurry photos</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Too dark to see</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Accidental shots and pocket videos</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Memes and saved images</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Photos of screens and slides</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Old receipts, tickets and papers</th><td><i class="k h"></i><span class="sr">Partly. </span><small>Receipts, any age</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Old QR codes and passes</th><td><i class="k h"></i><span class="sr">Partly. </span><small>QR codes, any age</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Screenshots sorted by what they say</th><td><i class="k h"></i><span class="sr">Partly. </span><small>Text search</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Screenshots over 30 days old</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Live Photos to stills, Live version cleared</th><td><i class="k h"></i><span class="sr">Partly. </span><small>Stills only</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+</tbody>
+<tbody><tr class="gr"><th scope="rowgroup" colspan="2">Space, watched</th><td class="t"></td></tr>
+<tr><th scope="row">Size on every group, biggest first</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Alerts at a limit you choose</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Reminders before trips and birthdays</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Monthly check-in</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Free space over time, with a Storage Score</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Favorites never suggested for clearing</th><td><i class="k n"></i><span class="sr">Not that we know of. </span></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+</tbody>
+<tbody><tr class="gr"><th scope="rowgroup" colspan="2">The basics</th><td class="t"></td></tr>
+<tr><th scope="row">Exact duplicates</th><td><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span><small>Built in</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Screenshots and screen recordings</th><td><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span><small>Albums</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+<tr><th scope="row">Bursts, slo-mo, panoramas and more</th><td><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span><small>Albums</small></td><td class="t"><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i><span class="sr">Yes. </span></td></tr>
+</tbody>
+</table>
+<p class="key"><span><i class="k y"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7.3 13.2 14.5 5"/></svg></i>Does it</span><span><i class="k h"></i>Partly</span><span><i class="k n"></i>Not that we know of</span></p>
+<p class="fine" style="margin-top:14px">TidyAway's features, checked against Apple Photos and iCloud in December 2026. Spot a mistake? <a href="mailto:hello@tidyaway.app?subject=Comparison%20page">Tell us</a> and we'll fix it.</p>
+</div></section>
+
+<section class="x-sec x-tint"><div class="wrap">
+<h2 class="h2">Where TidyAway goes further</h2>
+<div class="bn">
+<div class="bx w"><div class="vz"><div class="stp"><b>Copy</b><i></i><b>Check</b><i></i><b>Clear</b><i></i><b class="g">Get back</b></div></div><h3>An archive you already own</h3><p>Use the space in your Google Drive, OneDrive or Dropbox. Full size comes back anytime.</p></div>
+<div class="bx w"><div class="vz"><div class="vb"><div>Original, in your archive<i></i></div><div class="s">Copy, on your iPhone<i></i></div></div></div><h3>Video size compression</h3><p>Big video, small copy. Still there to watch and share. Just lighter to carry.</p></div>
+<div class="bx"><div class="vz tl"><img src="assets/moments/D2-first-steps-800.jpg" alt="A toddler taking first steps"><span>Abby · First steps</span></div><h3>Memories: every kid, every year</h3><p>Each child gets a page. TidyAway suggests milestones, you keep the good ones.</p></div>
+<div class="bx"><div class="vz oops"><img src="assets/moments/D6-city-trip-800.jpg" alt=""><img src="assets/moments/D5-sunset-800.jpg" alt=""><img src="assets/moments/D1-fireworks-800.jpg" alt=""></div><h3>The oops pile</h3><p>Blurry shots, dark shots, pocket videos. Rounded up for you to judge.</p></div>
+<div class="bx"><div class="vz gz"><svg viewBox="0 0 220 130" aria-hidden="true"><path d="M20 115A90 90 0 0 1 200 115" fill="none" stroke="var(--card)" stroke-width="20" stroke-linecap="round"/><path d="M20 115A90 90 0 0 1 163 42" fill="none" stroke="var(--accent)" stroke-width="20" stroke-linecap="round"/><path d="M155 60 178 27" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><text x="110" y="100" text-anchor="middle" fill="var(--ink)" font-size="17" font-weight="650">You set the line</text></svg></div><h3>A heads-up, not a surprise</h3><p>An alert when space drops below your line, and a nudge before trips and birthdays.</p></div>
+</div></div></section>
+
 <section class="x-sec"><div class="wrap">
 <h2 class="h2">A sync is not an archive. Try it.</h2>
 <p class="lead">Same photo, two setups. Clear it from the iPhone and see what's left.</p>
@@ -157,46 +224,6 @@ body{padding-bottom:0!important}
 </div></section>
 
 <section class="x-sec" style="padding-top:0"><div class="wrap">
-<h2 class="h2">Side by side, fair and square</h2>
-<table class="mx"><thead><tr><th scope="col"><span class="sr">What you want to do</span></th><th scope="col">Apple Photos and iCloud</th><th scope="col" class="t">TidyAway</th></tr></thead><tbody>
-<tr><th scope="row">Clear exact duplicates</th><td data-n="Apple"><i class="m y"></i><b>Built in.</b> Merges them well.</td><td data-n="TidyAway" class="t"><i class="m y"></i><b>Yes.</b> No reason to switch for this.</td></tr>
-<tr><th scope="row">Find screenshots</th><td data-n="Apple"><i class="m y"></i><b>Built in.</b> They have an album.</td><td data-n="TidyAway" class="t"><i class="m y"></i><b>Yes.</b> With sizes, old ones grouped.</td></tr>
-<tr><th scope="row">Keep smaller copies on the phone</th><td data-n="Apple"><i class="m y"></i><b>Optimize Storage.</b> Originals use your iCloud space.</td><td data-n="TidyAway" class="t"><i class="m y"></i><b>For big videos.</b> Originals use the storage you pick.</td></tr>
-<tr><th scope="row">Compress a video you already have</th><td data-n="Apple"><i class="m h"></i><b>Not in Photos.</b> Apple points to iMovie.</td><td data-n="TidyAway" class="t"><i class="m y"></i><b>Low, Medium or High.</b> One video or a batch.</td></tr>
-<tr><th scope="row">Relive family moments</th><td data-n="Apple"><i class="m y"></i><b>Memory movies,</b> set to music. People and pets too.</td><td data-n="TidyAway" class="t"><i class="m y"></i><b>A page per child,</b> with ages, milestones and years.</td></tr>
-<tr><th scope="row">Turn Live Photos into stills</th><td data-n="Apple"><i class="m h"></i><b>Partly.</b> The Live versions stay until you delete them.</td><td data-n="TidyAway" class="t"><i class="m y"></i><b>Start to finish.</b> Makes the still, checks it, then asks to clear the Live one.</td></tr>
-<tr><th scope="row">Copy to Google Drive, OneDrive or Dropbox</th><td data-n="Apple"><i class="m h"></i><b>By hand.</b> Share or save, then check it yourself.</td><td data-n="TidyAway" class="t"><i class="m y"></i><b>Every copy checked.</b> Then clear, then get back.</td></tr>
-<tr><th scope="row">Pick the best of look-alike shots</th><td data-n="Apple"><i class="m"></i>Not that we know of.</td><td data-n="TidyAway" class="t"><i class="m y"></i><b>Grouped,</b> with the best one suggested.</td></tr>
-<tr><th scope="row">Round up blurry and accidental shots</th><td data-n="Apple"><i class="m"></i>Not that we know of.</td><td data-n="TidyAway" class="t"><i class="m y"></i><b>Each in its own group,</b> with its size.</td></tr>
-</tbody></table>
-<p class="key"><span><i class="m y"></i>Does it</span><span><i class="m h"></i>Partly</span><span><i class="m"></i>Not that we know of</span></p>
-<p class="fine" style="margin-top:14px">Last checked December 2026. Spot a mistake? <a href="mailto:hello@tidyaway.app?subject=Comparison%20page">Tell us</a> and we'll fix it.</p>
-</div></section>
-
-<section class="x-sec" style="padding-top:0"><div class="wrap">
-<h2 class="h2">Where TidyAway goes further</h2>
-<div class="bn">
-<div class="bx w"><div class="vz"><div class="stp"><b>Copy</b><i></i><b>Check</b><i></i><b>Clear</b><i></i><b class="g">Get back</b></div></div><h3>An archive you already own</h3><p>Use the space in your Google Drive, OneDrive or Dropbox. Full size comes back anytime.</p></div>
-<div class="bx w"><div class="vz"><div class="vb"><div>Original, in your archive<i></i></div><div class="s">Copy, on your iPhone<i></i></div></div></div><h3>Video size compression</h3><p>Big video, small copy. Still there to watch and share. Just lighter to carry.</p></div>
-<div class="bx"><div class="vz tl"><img src="assets/moments/D2-first-steps-800.jpg" alt="A toddler taking first steps"><span>Abby · First steps</span></div><h3>Memories: every kid, every year</h3><p>Each child gets a page. TidyAway suggests milestones, you keep the good ones.</p></div>
-<div class="bx"><div class="vz oops"><img src="assets/moments/D6-city-trip-800.jpg" alt=""><img src="assets/moments/D5-sunset-800.jpg" alt=""><img src="assets/moments/D1-fireworks-800.jpg" alt=""></div><h3>The oops pile</h3><p>Blurry shots, dark shots, pocket videos. Rounded up for you to judge.</p></div>
-<div class="bx"><div class="vz gz"><svg viewBox="0 0 220 130" aria-hidden="true"><path d="M20 115A90 90 0 0 1 200 115" fill="none" stroke="var(--card)" stroke-width="20" stroke-linecap="round"/><path d="M20 115A90 90 0 0 1 163 42" fill="none" stroke="var(--accent)" stroke-width="20" stroke-linecap="round"/><path d="M155 60 178 27" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><text x="110" y="100" text-anchor="middle" fill="var(--ink)" font-size="17" font-weight="650">You set the line</text></svg></div><h3>A heads-up, not a surprise</h3><p>An alert when space drops below your line, and a nudge before trips and birthdays.</p></div>
-</div></div></section>
-
-
-<section class="x-sec x-all" id="all"><div class="wrap">
-<h2 class="h2">The full list</h2>
-<p class="lead">What TidyAway does that, as far as we know, Apple Photos doesn't.</p>
-<div class="al">
-<div class="ag"><h3>Archive<span aria-hidden="true">6</span></h3><ul><li><b>Your storage, your pick</b> Google Drive, OneDrive, Dropbox, iCloud Drive or a home file server.</li><li><b>Every copy checked</b> Before anything can leave your iPhone.</li><li><b>Whole years and trips</b> Move them out in one go.</li><li><b>Copy tonight</b> Big batches run while your iPhone charges.</li><li><b>Already archived</b> Finds what's safely copied but still taking up room.</li><li><b>Get back</b> Any photo or video returns, full size.</li></ul></div>
-<div class="ag"><h3>Video size compression<span aria-hidden="true">3</span></h3><ul><li><b>Low, Medium or High</b> See the size before and after.</li><li><b>One video or a batch</b> Pick the big ones, do them together.</li><li><b>Original goes to your archive first</b> Copied and checked before the small one takes its place.</li></ul></div>
-<div class="ag"><h3>Memories<span aria-hidden="true">4</span></h3><ul><li><b>A page for each child</b> With their age on every moment.</li><li><b>Milestones, suggested</b> First steps, birthdays, first days. You confirm each one.</li><li><b>Best of every year</b> Picked for you to keep or swap, then protected.</li><li><b>Saved in plain folders</b> By child, year and event, in your own storage.</li></ul></div>
-<div class="ag"><h3>Smart groups<span aria-hidden="true">8</span></h3><ul><li><b>Look-alikes</b> Best shot kept.</li><li><b>Selfie takes</b> Best of each run kept.</li><li><b>Blurry, too dark, accidental</b> Three groups, each with its size.</li><li><b>Pocket videos</b> Tiny clips and black ones.</li><li><b>Memes and saved images</b> Stickers and memes, away from real photos.</li><li><b>Photos of screens</b> Slides, whiteboards, reminders.</li><li><b>Snapped and forgot</b> Papers over 3 months old. Apple groups receipts too, just not by age that we know of.</li><li><b>Live Photos to stills</b> The still stays, the Live version can go.</li></ul></div>
-<div class="ag"><h3>Screenshots, sorted<span aria-hidden="true">3</span></h3><ul><li><b>By what they say</b> Login codes, expired tickets, receipts, chats and maps.</li><li><b>Read on your iPhone</b> The words are never kept or sent.</li><li><b>Old ones apart</b> Anything over 30 days, in its own list.</li></ul></div>
-<div class="ag"><h3>Space, watched<span aria-hidden="true">6</span></h3><ul><li><b>Biggest first</b> Every group shows its size.</li><li><b>Low-space alerts</b> You choose the line.</li><li><b>Calendar reminders</b> Room to spare before trips and birthdays.</li><li><b>Monthly check-in</b> What piled up since last time.</li><li><b>Free space over time</b> A chart, plus a Storage Score.</li><li><b>Favorites stay put</b> Never suggested for clearing.</li></ul></div>
-</div></div></section>
-
-<section class="x-sec"><div class="wrap">
 <h2 class="h2">So, which one do you need?</h2>
 <div class="ch"><div><h3>Apple Photos may be all you need if</h3><ul><li>You have plenty of iCloud space</li><li>Optimize Storage is already on</li><li>You only want to clear a few doubles</li></ul></div>
 <div class="t"><h3>TidyAway earns its spot if</h3><ul><li>Your iCloud is full and you don't want a bigger plan</li><li>You have space sitting in Google Drive or OneDrive</li><li>You want it off the phone, but not gone</li></ul></div></div>
